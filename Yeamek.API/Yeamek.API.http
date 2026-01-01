@@ -1,0 +1,6 @@
+@Yeamek.API_HostAddress = http://localhost:5219
+
+GET {{Yeamek.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

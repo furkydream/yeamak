@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Yeamek.API/Yeamek.API.csproj" />
+  <Project Path="Yeamek.Core/Yeamek.Core.csproj" />
+  <Project Path="Yeamek.Data/Yeamek.Data.csproj" />
+  <Project Path="Yeamek.Service/Yeamek.Service.csproj" />
+</Solution>
